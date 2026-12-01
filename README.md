@@ -22,6 +22,7 @@
 
 ## 🧬 about
 
+```python
 me = {
     "name": "Sumit Pathak",
     "based": "Pune, India",
@@ -42,7 +43,7 @@ me = {
     "languages": ["Python", "Java", "C++", "JavaScript"],
     "mindset": "Learn. Build. Break. Improve."
 }
-
+```
 
 I'm a Computer Science undergraduate passionate about building practical software solutions and exploring emerging technologies.
 
@@ -69,17 +70,20 @@ I enjoy taking ideas from concept to implementation, experimenting with new tech
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>☁️ Task Manager</h3>
-      <sub><b>Full Stack Development · Cloud Computing</b></sub>
-      <p>A task management application focused on full-stack development, task organization, user interaction, and exploring cloud deployment using AWS.</p>
+      <h3>📋 <a href="https://github.com/Sumitpathak29/mern-task-manager">TaskMe: MERN Task Manager</a></h3>
+      <sub><b>Full Stack Development · MERN</b></sub>
+      <p>A full-stack task management application with an interactive dashboard, task prioritization and progress tracking, team management, activity tracking, trash recovery, and JWT-based authentication.</p>
       <p>
-        <code>MongoDB</code>
-        <code>Express.js</code>
         <code>React</code>
+        <code>Redux Toolkit</code>
+        <code>Tailwind CSS</code>
         <code>Node.js</code>
-        <code>AWS</code>
+        <code>Express.js</code>
+        <code>MongoDB</code>
       </p>
-      <img src="https://img.shields.io/badge/Coming%20Soon-E5EE4E?style=for-the-badge&labelColor=0A0A0A" />
+      <a href="https://github.com/Sumitpathak29/mern-task-manager">
+        <img src="https://img.shields.io/badge/View%20Project-A21517?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/Sumitpathak29/gpt-language-model-from-scratch">GPT Language Model from Scratch</a></h3>
@@ -141,4 +145,5 @@ I enjoy taking ideas from concept to implementation, experimenting with new tech
 
 <p align="center">
   <b>Development</b><br/><br/>
-  <img src="https
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,nodejs,express,mongodb,git,github&perline=8&theme=dark" />
+</p>
